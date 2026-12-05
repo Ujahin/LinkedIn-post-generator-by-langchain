@@ -1,4 +1,4 @@
-# LinledIn-post-generator-by-langchain
+# LinkedIn-post-generator-by-langchain
 
 ## Project Overview
 
