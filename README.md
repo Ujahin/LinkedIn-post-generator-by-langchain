@@ -1,6 +1,6 @@
 # LinkedIn-post-generator-by-langchain
 
-[![Open In Colab](https://colab.research.google.com/drive/1K78YZBMJ-0O9M_ZX2OOz5qijDlnMV8-L?usp=sharing)](COLAB_NOTEBOOK_LINK)
+[[Open In Colab](https://colab.research.google.com/drive/1K78YZBMJ-0O9M_ZX2OOz5qijDlnMV8-L?usp=sharing)]
 ## Project Overview
 
 This project implements an AI-powered LinkedIn Post Generator using **LangChain and Groq LLM**. It generates professional and engaging LinkedIn posts based on user-provided topics and preferred languages.
